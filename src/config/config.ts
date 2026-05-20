@@ -6,5 +6,6 @@ dotenv.config({
 const config = {
   connect_string: process.env.CONNECTIONSTRING,
   port: process.env.PORT,
+  secreat: process.env.SECREAT,
 };
 export default config;
